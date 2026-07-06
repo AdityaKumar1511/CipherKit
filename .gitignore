@@ -1,0 +1,37 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Compiled objects / binaries
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# IDE / editor
+.vs/
+.vscode/
+*.user
+.idea/
+
+# Doxygen generated output (Doxyfile itself IS tracked)
+docs/html/
+docs/xml/
+docs/latex/
+
+# OS junk
+.DS_Store
+Thumbs.db
